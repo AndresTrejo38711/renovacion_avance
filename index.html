@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ============================================================
+       Elecciones del Cabildo 2027 – Resguardo Indígena El Gran Mallama
+       Pueblo de los Pastos · Mallama, Nariño
+       Página informativa. HTML, CSS y JavaScript puro (sin frameworks).
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elecciones del Cabildo 2027 · Resguardo Indígena El Gran Mallama</title>
+  <meta name="description" content="Información sobre la jornada de elecciones del Cabildo 2027 del Resguardo Indígena El Gran Mallama (pueblo de los Pastos, Mallama, Nariño) y perfiles de los candidatos. Página informativa.">
+  <meta name="theme-color" content="#1F1410">
+
+  <!-- Datos para cuando se comparte el enlace por WhatsApp o redes -->
+  <meta property="og:title" content="Elecciones del Cabildo 2027 – Resguardo Indígena El Gran Mallama">
+  <meta property="og:description" content="Conoce la información de la jornada y el perfil de los candidatos.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Tipografías de Google Fonts.
+       "preconnect" adelanta la conexión para que carguen más rápido.
+       "display=swap" muestra el texto de inmediato con una letra del sistema
+       mientras llega la tipografía (importante con datos móviles lentos). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+
+  <!-- "?v=2" es el número de versión. Cuando cambies el CSS o el JS,
+       súbelo (v=3, v=4...) para que los celulares descarguen la versión
+       nueva en vez de usar la copia vieja guardada (caché). -->
+  <link rel="stylesheet" href="css/styles.css?v=2">
+</head>
+<body>
+
+  <!-- ============================================================
+       SPRITE SVG: aquí se dibujan UNA sola vez los símbolos de los
+       Pastos. Luego se reutilizan en toda la página con
+       <use href="#nombre">, así no se repite el código.
+       ============================================================ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- CHURO CÓSMICO: espiral doble de los Pastos.
+           Usa "currentColor": toma el color de texto (color) del CSS. -->
+      <symbol id="churo" viewBox="-46 -50 100 100">
+        <!-- Brazo 1: semicírculos que crecen alternando dos centros -->
+        <path d="M8 0 A8 8 0 0 0 -8 0 A16 16 0 0 0 24 0 A24 24 0 0 0 -24 0 A32 32 0 0 0 40 0 A40 40 0 0 0 -40 0"
+              fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <!-- Brazo 2: el mismo trazo girado media vuelta, entrelazado con el primero -->
+        <path d="M0 0 A8 8 0 0 0 16 0 A16 16 0 0 0 -16 0 A24 24 0 0 0 32 0 A32 32 0 0 0 -32 0 A40 40 0 0 0 48 0"
+              fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="4" cy="0" r="4.5" fill="currentColor"/>
+      </symbol>
+
+      <!-- SOL DE LOS PASTOS: estrella de ocho puntas de la cerámica y los
+           petroglifos de los Pastos. Un brazo se dibuja una vez y se gira. -->
+      <path id="brazo-sol" d="M0 -48 L8 -22 L0 -14 L-8 -22 Z"/>
+      <path id="linea-sol" d="M0 -40 L3 -27 L0 -23 L-3 -27 Z"/>
+      <symbol id="sol" viewBox="-50 -50 100 100">
+        <use href="#brazo-sol" fill="#A33B20"/>
+        <use href="#brazo-sol" fill="#1F1410" transform="rotate(45)"/>
+        <use href="#brazo-sol" fill="#A33B20" transform="rotate(90)"/>
+        <use href="#brazo-sol" fill="#1F1410" transform="rotate(135)"/>
+        <use href="#brazo-sol" fill="#A33B20" transform="rotate(180)"/>
+        <use href="#brazo-sol" fill="#1F1410" transform="rotate(225)"/>
+        <use href="#brazo-sol" fill="#A33B20" transform="rotate(270)"/>
+        <use href="#brazo-sol" fill="#1F1410" transform="rotate(315)"/>
+        <g fill="#F1E2C4">
+          <use href="#linea-sol"/>
+          <use href="#linea-sol" transform="rotate(45)"/>
+          <use href="#linea-sol" transform="rotate(90)"/>
+          <use href="#linea-sol" transform="rotate(135)"/>
+          <use href="#linea-sol" transform="rotate(180)"/>
+          <use href="#linea-sol" transform="rotate(225)"/>
+          <use href="#linea-sol" transform="rotate(270)"/>
+          <use href="#linea-sol" transform="rotate(315)"/>
+        </g>
+        <circle r="18" fill="#F1E2C4" stroke="#1F1410" stroke-width="3"/>
+        <circle r="7" fill="#A33B20"/>
+      </symbol>
+
+      <!-- MONO: figura inspirada en los platos de cerámica de los Pastos,
+           donde los monos giran en círculo tomados de las manos y con la
+           cola enroscada como un churo. La cabeza apunta hacia afuera. -->
+      <g id="mono" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <circle cy="-12" r="5" fill="currentColor" stroke="none"/>
+        <ellipse cy="-1" rx="4.2" ry="7.5" fill="currentColor" stroke="none"/>
+        <path d="M-2 -6 L-13 -10 L-20 -5 M2 -6 L13 -10 L20 -5" stroke-width="2.6"/>
+        <path d="M-2 4 L-9 9 L-8 14 M2 4 L9 9 L8 14" stroke-width="2.6"/>
+        <path d="M0 6 C0 15 -9 19 -12 13 C-14 9 -8 7 -8 11" stroke-width="2.2"/>
+      </g>
+
+      <!-- DANZA DE LOS MONOS: 8 monos en círculo (radio 66) -->
+      <g id="danza">
+        <use href="#mono" transform="rotate(0) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(45) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(90) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(135) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(180) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(225) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(270) translate(0 -66)"/>
+        <use href="#mono" transform="rotate(315) translate(0 -66)"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Enlace oculto para quien navega con teclado o lector de pantalla:
+       permite saltar directamente al contenido principal. -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Franja con el patrón cuadriculado de la wiphala -->
+  <div class="franja-wiphala" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       MENÚ DE NAVEGACIÓN
+       Queda fijo arriba al bajar por la página (position: sticky).
+       ============================================================ -->
+  <nav class="menu" aria-label="Secciones de la página">
+    <ul class="menu__lista">
+      <li><a href="#jornada">Jornada</a></li>
+      <li><a href="#candidatos">Candidatos</a></li>
+      <li><a href="#mapa">Mapa</a></li>
+      <li><a href="#participar">Participar</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       1. ENCABEZADO (HERO)
+       A la derecha (o arriba en celular) hay un "plato" al estilo de la
+       cerámica de los Pastos: borde rojo, la danza de los monos girando
+       lentamente y en el centro el Sol de los Pastos con el churo cósmico.
+       ============================================================ -->
+  <header class="hero">
+    <div class="hero__contenido contenedor">
+
+      <div class="hero__plato" aria-hidden="true">
+        <svg class="plato" viewBox="-112 -112 224 224" focusable="false">
+          <!-- Plato: fondo crema y borde rojo -->
+          <circle r="108" fill="#F1E2C4" stroke="#A33B20" stroke-width="7"/>
+          <!-- Anillo de cuentas negras -->
+          <circle r="97" fill="none" stroke="#1F1410" stroke-width="7" stroke-dasharray="4 6.16"/>
+          <circle r="89" fill="none" stroke="#A33B20" stroke-width="2"/>
+          <!-- Danza de los monos (gira lentamente) -->
+          <g class="plato__danza" style="color:#1F1410"><use href="#danza"/></g>
+          <!-- Sol de los Pastos -->
+          <circle r="44" fill="none" stroke="#A33B20" stroke-width="2"/>
+          <use href="#sol" x="-42" y="-42" width="84" height="84"/>
+          <!-- Churo cósmico en el corazón del sol (gira lentamente) -->
+          <g class="plato__churo" style="color:#1F1410">
+            <use href="#churo" x="-12" y="-12" width="24" height="24"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero__texto">
+        <p class="hero__lugar">Pueblo de los Pastos · Mallama · Nariño</p>
+        <h1 class="hero__titulo">
+          Elecciones del Cabildo 2027
+          <span class="hero__resguardo">Resguardo Indígena El Gran Mallama</span>
+        </h1>
+        <p class="hero__subtitulo">
+          Información para toda la comunidad: cuándo y dónde votar, y quiénes
+          aspiran a servir en nuestro gobierno propio.
+        </p>
+        <a class="boton boton--hero" href="#candidatos">Conoce a los candidatos</a>
+      </div>
+
+    </div>
+    <!-- Chumbe: faja tejida que cierra el encabezado -->
+    <div class="chumbe" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============================================================
+         2. INFORMACIÓN DE LA JORNADA
+         Los textos entre corchetes son de ejemplo. Se reemplazan
+         automáticamente con lo que diga "jornada" en
+         data/candidatos.json (atributo data-campo).
+         ============================================================ -->
+    <section class="seccion contenedor" id="jornada" aria-labelledby="titulo-jornada">
+      <h2 class="seccion__titulo" id="titulo-jornada">Información de la jornada</h2>
+
+      <dl class="jornada">
+        <div class="jornada__item">
+          <dt>Fecha</dt>
+          <dd data-campo="fecha">[Fecha de la jornada]</dd>
+        </div>
+        <div class="jornada__item">
+          <dt>Horario</dt>
+          <dd data-campo="horario">[Hora de apertura] a [Hora de cierre]</dd>
+        </div>
+        <div class="jornada__item">
+          <dt>Lugar de votación</dt>
+          <dd data-campo="lugar">[Lugar de votación]</dd>
+        </div>
+        <div class="jornada__item">
+          <dt>¿Quién puede votar?</dt>
+          <dd data-campo="quienPuedeVotar">[Quiénes pueden votar]</dd>
+        </div>
+        <div class="jornada__item">
+          <dt>¿Qué documento llevar?</dt>
+          <dd data-campo="documento">[Documento que se debe presentar]</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Separador: faja tejida (chumbe) con el churo en el centro -->
+    <div class="separador" aria-hidden="true">
+      <span class="separador__medallon">
+        <svg class="separador__icono separador__icono--churo"><use href="#churo"></use></svg>
+      </span>
+    </div>
+
+    <!-- ============================================================
+         3. CANDIDATOS
+         Las tarjetas se crean con JavaScript a partir del JSON.
+         ============================================================ -->
+    <section class="seccion contenedor" id="candidatos" aria-labelledby="titulo-candidatos">
+      <h2 class="seccion__titulo" id="titulo-candidatos">Candidatos</h2>
+      <p class="nota-orden">
+        Para garantizar la neutralidad, el orden de las tarjetas cambia
+        al azar cada vez que se abre la página.
+      </p>
+
+      <!-- aria-live avisa a los lectores de pantalla cuando terminan de cargar -->
+      <div class="candidatos" id="lista-candidatos" aria-live="polite">
+        <!-- Mensaje de carga con el churo girando -->
+        <div class="cargando">
+          <svg class="cargando__churo" aria-hidden="true" focusable="false"><use href="#churo"></use></svg>
+          <p>Cargando candidatos…</p>
+        </div>
+      </div>
+
+      <noscript>
+        <p class="aviso">Para ver los candidatos es necesario activar JavaScript en el navegador.</p>
+      </noscript>
+    </section>
+
+    <!-- Separador: faja tejida (chumbe) con el Sol de los Pastos -->
+    <div class="separador" aria-hidden="true">
+      <span class="separador__medallon">
+        <svg class="separador__icono" viewBox="-50 -50 100 100"><use href="#sol" x="-50" y="-50" width="100" height="100"></use></svg>
+      </span>
+    </div>
+
+    <!-- ============================================================
+         MAPA DEL TERRITORIO
+         Todo el contenido de esta sección lo crea js/mapa.js con los
+         datos de data/resguardo.json, data/veredas.json y
+         data/lugares.json. Se carga SOLO cuando la persona llega a la
+         sección (carga diferida), para ahorrar datos móviles.
+         ============================================================ -->
+    <section class="seccion contenedor" id="mapa" aria-labelledby="titulo-mapa">
+      <h2 class="seccion__titulo" id="titulo-mapa">Mapa del territorio</h2>
+      <p class="mapa__intro">
+        Veredas, instituciones educativas, salud y sitios naturales y
+        culturales del Resguardo Indígena El Gran Mallama.
+      </p>
+
+      <!-- Tarjetas "Sobre el territorio" (desde data/resguardo.json) -->
+      <h3 class="mapa__subtitulo">Sobre el territorio</h3>
+      <div class="territorio" id="territorio" aria-live="polite">
+        <div class="cargando">
+          <svg class="cargando__churo" aria-hidden="true" focusable="false"><use href="#churo"></use></svg>
+          <p>Cargando información del territorio…</p>
+        </div>
+      </div>
+
+      <!-- Filtros: botones que muestran u ocultan cada capa del mapa -->
+      <h3 class="mapa__subtitulo">Explora el mapa</h3>
+      <div class="filtros" id="mapa-filtros" role="group" aria-label="Filtros del mapa"></div>
+
+      <div class="mapa__contenedor">
+        <!-- Aquí Leaflet dibuja el mapa -->
+        <div class="mapa__lienzo" id="mapa-lienzo" role="region"
+             aria-label="Mapa interactivo del territorio. Usa la tecla Tab para recorrer los marcadores y Enter para ver su información.">
+          <div class="cargando">
+            <svg class="cargando__churo" aria-hidden="true" focusable="false"><use href="#churo"></use></svg>
+            <p>Cargando mapa…</p>
+          </div>
+        </div>
+
+        <!-- Leyenda de íconos, colores y bordes -->
+        <div class="leyenda" id="mapa-leyenda"></div>
+      </div>
+
+      <!-- EDITAR: reemplaza [mes y año] por la fecha en que se aplicó la encuesta -->
+      <p class="mapa__nota">
+        Ubicaciones aproximadas basadas en fuentes públicas. Los datos de
+        conectividad provienen de la encuesta de diagnóstico digital aplicada
+        en la comunidad ([mes y año]).
+      </p>
+
+      <details class="desplegable">
+        <summary>Fuentes</summary>
+        <ul class="desplegable__lista" id="lista-fuentes">
+          <li>Cargando…</li>
+        </ul>
+      </details>
+
+      <details class="desplegable desplegable--ubicar">
+        <summary>Lugares y veredas por ubicar <span id="por-ubicar-cuenta"></span></summary>
+        <p class="por-ubicar__llamado">¿Sabes dónde queda? Ayúdanos a completar el mapa</p>
+        <div id="por-ubicar-contenido">
+          <p>Cargando…</p>
+        </div>
+      </details>
+
+      <noscript>
+        <p class="aviso">Para ver el mapa es necesario activar JavaScript en el navegador.</p>
+      </noscript>
+    </section>
+
+    <!-- ============================================================
+         5. ¿POR QUÉ ES IMPORTANTE PARTICIPAR?
+         Banda de color rojo tierra, como la pintura de la cerámica Pasto.
+         ============================================================ -->
+    <section class="banda" id="participar" aria-labelledby="titulo-participar">
+      <div class="borde-escalonado borde-escalonado--banda-arriba" aria-hidden="true"></div>
+      <div class="seccion contenedor">
+        <h2 class="seccion__titulo seccion__titulo--claro" id="titulo-participar">¿Por qué es importante participar?</h2>
+
+        <div class="razones">
+          <article class="razon">
+            <svg class="razon__icono" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false">
+              <use href="#sol" x="-50" y="-50" width="100" height="100"/>
+            </svg>
+            <h3>Gobierno propio</h3>
+            <p>
+              El cabildo es nuestra autoridad tradicional. Al elegirlo, la
+              comunidad ejerce su derecho a gobernarse según su pensamiento,
+              sus usos y sus costumbres.
+            </p>
+          </article>
+          <article class="razon">
+            <svg class="razon__icono" viewBox="-92 -92 184 184" aria-hidden="true" focusable="false" style="color:#1F1410">
+              <circle r="88" fill="#F1E2C4" stroke="#A33B20" stroke-width="6"/>
+              <use href="#danza"/>
+              <circle r="22" fill="#A33B20"/>
+            </svg>
+            <h3>La voz de todas las veredas</h3>
+            <p>
+              Cada voto cuenta. Cuando participamos desde todos los sectores
+              del resguardo, la decisión refleja el sentir de toda la comunidad.
+            </p>
+          </article>
+          <article class="razon">
+            <svg class="razon__icono razon__icono--churo" aria-hidden="true" focusable="false"><use href="#churo"></use></svg>
+            <h3>Decidir con información</h3>
+            <p>
+              Conocer la trayectoria y las propuestas de cada candidato nos
+              ayuda a decidir con libertad y conciencia, en minga y con respeto.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       6. PIE DE PÁGINA
+       ============================================================ -->
+  <footer class="pie">
+    <div class="chumbe" aria-hidden="true"></div>
+    <div class="pie__contenido contenedor">
+      <svg class="pie__sol" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false">
+        <use href="#sol" x="-50" y="-50" width="100" height="100"/>
+      </svg>
+      <p class="pie__nombre">Resguardo Indígena El Gran Mallama</p>
+      <p>Pueblo de los Pastos · Mallama, Nariño, Colombia</p>
+      <p class="pie__neutral"><strong>Esta página es informativa y no apoya a ningún candidato.</strong></p>
+      <p class="pie__simbolos">
+        Los símbolos de esta página —el Sol de los Pastos, el churo cósmico
+        y la danza de los monos— están inspirados en la cerámica y los
+        petroglifos del pueblo de los Pastos.
+      </p>
+      <p class="pie__creditos">
+        Proyecto: Innovación digital en el territorio indígena – Fondo Álvaro Ulcué Chocué
+      </p>
+    </div>
+    <div class="franja-wiphala" aria-hidden="true"></div>
+  </footer>
+
+  <!-- ============================================================
+       4. PERFIL DEL CANDIDATO (VENTANA MODAL)
+       Se usa el elemento nativo <dialog>: se cierra con la tecla Esc,
+       mantiene el foco del teclado dentro de la ventana y es accesible.
+       ============================================================ -->
+  <dialog class="perfil" id="perfil" aria-labelledby="perfil-nombre">
+    <div class="perfil__barra" aria-hidden="true"></div>
+    <button class="perfil__cerrar" type="button" id="perfil-cerrar" aria-label="Cerrar perfil">
+      <span aria-hidden="true">×</span> Cerrar
+    </button>
+
+    <div class="perfil__cuerpo">
+      <div class="perfil__cabecera">
+        <div class="perfil__marco">
+          <img class="perfil__foto" id="perfil-foto" src="img/silueta.svg" alt="" width="400" height="400">
+        </div>
+        <div>
+          <h2 class="perfil__nombre" id="perfil-nombre">[Nombre]</h2>
+          <p class="perfil__vereda"><span class="etiqueta">Vereda / sector:</span> <span id="perfil-vereda"></span></p>
+        </div>
+      </div>
+
+      <h3 class="perfil__subtitulo">Trayectoria y experiencia en la comunidad</h3>
+      <p id="perfil-trayectoria"></p>
+
+      <h3 class="perfil__subtitulo">Propuestas principales</h3>
+      <ol class="perfil__propuestas" id="perfil-propuestas"></ol>
+
+      <h3 class="perfil__subtitulo">Mensaje a la comunidad</h3>
+      <blockquote class="perfil__lema" id="perfil-lema"></blockquote>
+    </div>
+  </dialog>
+
+  <!-- ============================================================
+       PLANTILLA DE TARJETA
+       <template> no se muestra en pantalla: JavaScript la copia una
+       vez por cada candidato. Así las 3 tarjetas son idénticas.
+       ============================================================ -->
+  <template id="plantilla-tarjeta">
+    <article class="tarjeta">
+      <div class="tarjeta__marco">
+        <img class="tarjeta__foto" src="" alt="" width="400" height="400" loading="lazy" decoding="async">
+      </div>
+      <div class="tarjeta__texto">
+        <h3 class="tarjeta__nombre"></h3>
+        <p class="tarjeta__vereda"><span class="etiqueta">Vereda / sector:</span> <span class="tarjeta__vereda-valor"></span></p>
+      </div>
+      <button class="boton tarjeta__boton" type="button">Ver perfil</button>
+    </article>
+  </template>
+
+  <script src="js/main.js?v=2" defer></script>
+  <!-- El mapa: este archivo es liviano; Leaflet y los datos se descargan
+       solo cuando la persona llega a la sección "Mapa del territorio" -->
+  <script src="js/mapa.js?v=3" defer></script>
+</body>
+</html>

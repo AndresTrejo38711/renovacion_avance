@@ -1,0 +1,43 @@
+{
+  "nombre": "Resguardo Indígena El Gran Mallama",
+  "pueblo": "Pastos (con presencia del pueblo Awá en la zona de Gualcalá, vereda La Alegría)",
+  "organizacion": "AICO – Autoridades Indígenas de Colombia",
+  "municipio": "Mallama",
+  "departamento": "Nariño",
+  "cabecera_municipal": {
+    "nombre": "Piedrancha",
+    "lat": 1.1411,
+    "lng": -77.8648,
+    "altitud_msnm": 1809,
+    "distancia_pasto_km": 121,
+    "nota": "Fundada en 1646 a orillas del río Guabo. Está sobre la vía Pasto – Tumaco, al pie de la Loma de la Cruz."
+  },
+  "poblacion": {
+    "total": 9440,
+    "porcentaje_indigena": 93.33,
+    "porcentaje_rural": 86.2,
+    "fuente": "Defensoría del Pueblo, Alerta Temprana 025 de 2026"
+  },
+  "division": {
+    "corregimientos": ["Especial (Piedrancha)", "Puspued", "Chambú", "El Guabo", "Pususquer", "San Miguel", "Chucunés"],
+    "numero_veredas": 28,
+    "fuente": "Plan Municipal de Desarrollo de Mallama; Defensoría del Pueblo, AT 025 de 2026"
+  },
+  "cabildo": {
+    "cargos": ["Gobernador", "Regidor primero", "Regidor segundo", "Alcalde", "Alguacil"],
+    "elecciones": "En diciembre; la posesión es el 1 de enero",
+    "origen": "Organización tradicional reconocida en una escritura colonial de 1801",
+    "fuente": "Plan Municipal de Desarrollo de Mallama"
+  },
+  "limites": "Norte y oriente: Santacruz. Sur: Guachucal y Cumbal. Occidente: Ricaurte.",
+  "area_km2": 531,
+  "nota_area": "La Alcaldía reporta 531 km²; otras fuentes enciclopédicas reportan 626 km². Confirmar con el cabildo o la Alcaldía.",
+  "economia": "Caña panelera, café, plátano y frutales en la zona templada; papa, ganadería y lácteos en la parte alta; minería artesanal de oro.",
+  "fuentes": [
+    "Plan Municipal de Desarrollo de Mallama (repositorio ESAP)",
+    "Esquema de Ordenamiento Territorial de Mallama 2002-2010 (repositorio ESAP)",
+    "Contexto del Municipio de Mallama – CEDRE, Universidad de Nariño (2024)",
+    "Defensoría del Pueblo, Alerta Temprana 025 de 2026 (Ricaurte y Mallama)",
+    "Wikipedia y Kiddle: Mallama"
+  ]
+}

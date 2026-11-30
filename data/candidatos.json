@@ -1,0 +1,56 @@
+{
+  "jornada": {
+    "fecha": "[Fecha de la jornada, por ejemplo: domingo 00 de mes de 2027]",
+    "horario": "[Hora de apertura] a [Hora de cierre]",
+    "lugar": "[Lugar de votación]",
+    "quienPuedeVotar": "[Quiénes pueden votar, por ejemplo: comuneros inscritos en el censo del resguardo, desde cierta edad]",
+    "documento": "[Documento que se debe presentar el día de la votación]"
+  },
+  "candidatos": [
+    {
+      "id": "candidato-1",
+      "nombre": "Ana Pastora ",
+      "nombreCompleto": "Ana Pastora Belalcázar",
+      "vereda": "Piedrancha",
+      "foto": "data/candidata1.jpg",
+      "trayectoria": "Exgobernadora del cabildo indigena el gran Mallama",
+      "propuestas": [
+        "[Propuesta 1 del candidato 1]",
+        "[Propuesta 2 del candidato 1]",
+        "[Propuesta 3 del candidato 1]",
+        "[Propuesta 4 del candidato 1]"
+      ],
+      "lema": "[Lema o mensaje a la comunidad del candidato 1]"
+    },
+    {
+      "id": "candidato-2",
+      "nombre": "Camilo Ortiz",
+      "nombreCompleto": "David Camilo Ortiz",
+      "vereda": "Piedrancha",
+      "foto": "data/candidato2.jpg",
+      "trayectoria": "Aún sin informacion",
+      "propuestas": [
+        "[Propuesta 1 del candidato 2]",
+        "[Propuesta 2 del candidato 2]",
+        "[Propuesta 3 del candidato 2]",
+        "[Propuesta 4 del candidato 2]"
+      ],
+      "lema": "[Lema o mensaje a la comunidad del candidato 2]"
+    },
+    {
+      "id": "candidato-3",
+      "nombre": "Ingrid",
+      "nombreCompleto": "Ingrid Erazo",
+      "vereda": "Piedrancha",
+      "foto": "data/candidata3.jpg",
+      "trayectoria": "Aún sin informacion",
+      "propuestas": [
+        "[Propuesta 1 del candidato 3]",
+        "[Propuesta 2 del candidato 3]",
+        "[Propuesta 3 del candidato 3]",
+        "[Propuesta 4 del candidato 3]"
+      ],
+      "lema": "[Lema o mensaje a la comunidad del candidato 3]"
+    }
+  ]
+}

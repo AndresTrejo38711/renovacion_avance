@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 24" width="40" height="24" shape-rendering="crispEdges">
+  <!-- Chumbe: faja tejida tradicional. Fondo oscuro, rayas en los bordes
+       y una cadena de rombos de colores (se repite en horizontal). -->
+  <rect width="40" height="24" fill="#1F1410"/>
+  <rect y="0" width="40" height="2" fill="#C8102E"/>
+  <rect y="2" width="40" height="1" fill="#F2C230"/>
+  <rect y="21" width="40" height="1" fill="#F2C230"/>
+  <rect y="22" width="40" height="2" fill="#C8102E"/>
+  <!-- Rombo central amarillo con corazón rojo -->
+  <polygon points="20,5 28,12 20,19 12,12" fill="#F2C230" shape-rendering="auto"/>
+  <polygon points="20,8 24,12 20,16 16,12" fill="#A33B20" shape-rendering="auto"/>
+  <rect x="19" y="11" width="2" height="2" fill="#F1E2C4"/>
+  <!-- Medios rombos verdes en los bordes: al repetirse forman rombos completos -->
+  <polygon points="0,5 8,12 0,19" fill="#2E8B3E" shape-rendering="auto"/>
+  <polygon points="40,5 32,12 40,19" fill="#2E8B3E" shape-rendering="auto"/>
+  <polygon points="0,9 3,12 0,15" fill="#F1E2C4" shape-rendering="auto"/>
+  <polygon points="40,9 37,12 40,15" fill="#F1E2C4" shape-rendering="auto"/>
+</svg>

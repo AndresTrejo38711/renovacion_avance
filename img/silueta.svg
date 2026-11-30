@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Foto temporal: silueta genérica. Reemplazar por la foto real de cada candidato. -->
+  <rect width="400" height="400" fill="#E4D6BC"/>
+  <circle cx="200" cy="158" r="78" fill="#A88B68"/>
+  <path d="M60 400 C60 300 120 252 200 252 C280 252 340 300 340 400 Z" fill="#A88B68"/>
+</svg>

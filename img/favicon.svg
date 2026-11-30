@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100">
+  <!-- Ícono de la pestaña: Sol de los Pastos simplificado -->
+  <g fill="#A33B20">
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z"/>
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(90)"/>
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(180)"/>
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(270)"/>
+  </g>
+  <g fill="#1F1410">
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(45)"/>
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(135)"/>
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(225)"/>
+    <path d="M0 -49 L10 -20 L0 -12 L-10 -20 Z" transform="rotate(315)"/>
+  </g>
+  <circle r="17" fill="#F1E2C4" stroke="#1F1410" stroke-width="4"/>
+  <circle r="7" fill="#A33B20"/>
+</svg>

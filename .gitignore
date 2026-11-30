@@ -1,0 +1,54 @@
+# ==================================================================
+# .gitignore – Elecciones del Cabildo 2027 · Resguardo El Gran Mallama
+# Archivos y carpetas que NO se suben al repositorio.
+# ==================================================================
+
+# --- Variables de entorno y secretos -------------------------------
+# El archivo .env real nunca se sube. Solo se sube .env.example.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credenciales*
+credentials*
+
+# --- Datos privados ---------------------------------------------------
+# Si el cabildo pide que la información de los sitios sagrados no sea
+# pública, guárdala en esta carpeta: nunca se subirá ni se publicará.
+data/privado/
+
+# Borradores, respaldos y resultados crudos de la encuesta
+# (con datos personales de quienes respondieron).
+*.bak
+*.tmp
+encuesta-cruda*
+respuestas-encuesta*
+
+# --- Configuración local de herramientas -------------------------------
+# Configuración de Claude Code (servidor local de pruebas)
+.claude/
+# Visual Studio Code y JetBrains
+.vscode/
+.idea/
+# Extensión Live Server
+.history/
+
+# --- Archivos del sistema operativo --------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+._*
+# Linux
+*~
+
+# --- Otros --------------------------------------------------------------
+# Si algún día se usa Node.js para alguna herramienta
+node_modules/
+npm-debug.log*
+# Archivos de registro
+*.log

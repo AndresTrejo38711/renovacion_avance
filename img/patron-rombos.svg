@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 20" width="48" height="20">
+  <!-- Patrón de rombos inspirado en los tejidos andinos (se repite en horizontal) -->
+  <polygon points="24,1 35,10 24,19 13,10" fill="#9E1B24"/>
+  <polygon points="24,6 29,10 24,14 19,10" fill="#F2C230"/>
+  <!-- Medios rombos en los bordes: al repetirse forman rombos completos -->
+  <polygon points="0,1 11,10 0,19" fill="#1F5FA8"/>
+  <polygon points="48,1 37,10 48,19" fill="#1F5FA8"/>
+  <polygon points="0,7 4,10 0,13" fill="#FFFFFF"/>
+  <polygon points="48,7 44,10 48,13" fill="#FFFFFF"/>
+</svg>
